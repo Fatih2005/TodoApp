@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "1037461504260",
+    "firebase_url": "https://android-security-todoapp-96c0c-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "android-security-todoapp-96c0c",
+    "storage_bucket": "android-security-todoapp-96c0c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1037461504260:android:2909ad7a9f1c327e25d051",
+        "android_client_info": {
+          "package_name": "com.flokin.todoapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAwneGoenzhJ2HM64KHxIR9msAk3W9bfOk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
